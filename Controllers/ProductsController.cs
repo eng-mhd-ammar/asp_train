@@ -24,8 +24,6 @@ public class ProductsController : ControllerBase
     public async Task<IActionResult> GetById(int id)
     {
         var product = await _service.GetById(id);
-        if (product == null)
-            return NotFound();
         return Ok(product);
     }
 
@@ -45,8 +43,6 @@ public class ProductsController : ControllerBase
     public async Task<IActionResult> Update(int id, [FromForm] UpdateProductDto dto)
     {
         var result = await _service.Update(id, dto);
-        if (!result)
-            return NotFound();
         return NoContent();
     }
 
@@ -54,8 +50,6 @@ public class ProductsController : ControllerBase
     public async Task<IActionResult> Delete(int id)
     {
         var result = await _service.Delete(id);
-        if (!result)
-            return NotFound();
         return NoContent();
     }
 
@@ -63,8 +57,6 @@ public class ProductsController : ControllerBase
     public async Task<IActionResult> ForceDelete(int id)
     {
         var result = await _service.ForceDelete(id);
-        if (!result)
-            return NotFound();
         return NoContent();
     }
 
@@ -72,8 +64,6 @@ public class ProductsController : ControllerBase
     public async Task<IActionResult> Restore(int id)
     {
         var result = await _service.Restore(id);
-        if (!result)
-            return NotFound();
         return NoContent();
     }
 }

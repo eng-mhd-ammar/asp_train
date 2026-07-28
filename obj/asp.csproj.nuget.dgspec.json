@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/mhd-ammar/Desktop/asp/asp.csproj": {}
+    "/home/mhd-ammar/Desktop/asp_train/asp.csproj": {}
   },
   "projects": {
-    "/home/mhd-ammar/Desktop/asp/asp.csproj": {
+    "/home/mhd-ammar/Desktop/asp_train/asp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mhd-ammar/Desktop/asp/asp.csproj",
+        "projectUniqueName": "/home/mhd-ammar/Desktop/asp_train/asp.csproj",
         "projectName": "asp",
-        "projectPath": "/home/mhd-ammar/Desktop/asp/asp.csproj",
+        "projectPath": "/home/mhd-ammar/Desktop/asp_train/asp.csproj",
         "packagesPath": "/home/mhd-ammar/.nuget/packages/",
-        "outputPath": "/home/mhd-ammar/Desktop/asp/obj/",
+        "outputPath": "/home/mhd-ammar/Desktop/asp_train/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/mhd-ammar/.nuget/NuGet/NuGet.Config"

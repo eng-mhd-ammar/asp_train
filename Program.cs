@@ -29,6 +29,8 @@ builder.Services.AddValidatorsFromAssemblyContaining<ProductValidator>();
 
 var app = builder.Build();
 
+app.UseMiddleware<ExceptionMiddleware>();
+
 app.MapControllers();
 
 app.Run();

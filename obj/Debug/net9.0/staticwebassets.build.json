@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "SaU6QNJ1SwM4BFI8DIT9461QD9SiUPVC7jrIj3T5mqY=",
+  "Hash": "IgZ8mYqCI4qY3KqKbVF516q4aVcJ18F9G9GbEo3rhnM=",
   "Source": "asp",
   "BasePath": "_content/asp",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "asp/wwwroot",
       "Source": "asp",
-      "ContentRoot": "/home/mhd-ammar/Desktop/asp/wwwroot/",
+      "ContentRoot": "/home/mhd-ammar/Desktop/asp_train/wwwroot/",
       "BasePath": "_content/asp",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products.cs",
+      "Identity": "/home/mhd-ammar/Desktop/asp_train/wwwroot/uploads/products.cs",
       "SourceId": "asp",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/mhd-ammar/Desktop/asp/wwwroot/",
+      "ContentRoot": "/home/mhd-ammar/Desktop/asp_train/wwwroot/",
       "BasePath": "_content/asp",
       "RelativePath": "uploads/products#[.{fingerprint}]?.cs",
       "AssetKind": "All",
@@ -38,10 +38,10 @@
       "OriginalItemSpec": "wwwroot/uploads/products.cs"
     },
     {
-      "Identity": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
+      "Identity": "/home/mhd-ammar/Desktop/asp_train/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
       "SourceId": "asp",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/mhd-ammar/Desktop/asp/wwwroot/",
+      "ContentRoot": "/home/mhd-ammar/Desktop/asp_train/wwwroot/",
       "BasePath": "_content/asp",
       "RelativePath": "uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb#[.{fingerprint}]?.jpg",
       "AssetKind": "All",
@@ -62,7 +62,7 @@
   "Endpoints": [
     {
       "Route": "uploads/products.5ipweew5fc.cs",
-      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products.cs",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp_train/wwwroot/uploads/products.cs",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -107,7 +107,7 @@
     },
     {
       "Route": "uploads/products.cs",
-      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products.cs",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp_train/wwwroot/uploads/products.cs",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -144,7 +144,7 @@
     },
     {
       "Route": "uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
-      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp_train/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -181,7 +181,7 @@
     },
     {
       "Route": "uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.r3i6dtimhb.jpg",
-      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp_train/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
       "Selectors": [],
       "ResponseHeaders": [
         {

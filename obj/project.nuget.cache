@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "t7lUp1tXBCo=",
+  "dgSpecHash": "WsDxyj6YRkA=",
   "success": true,
-  "projectFilePath": "/home/mhd-ammar/Desktop/asp/asp.csproj",
+  "projectFilePath": "/home/mhd-ammar/Desktop/asp_train/asp.csproj",
   "expectedPackageFiles": [
     "/home/mhd-ammar/.nuget/packages/automapper/12.0.1/automapper.12.0.1.nupkg.sha512",
     "/home/mhd-ammar/.nuget/packages/automapper.extensions.microsoft.dependencyinjection/12.0.1/automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
