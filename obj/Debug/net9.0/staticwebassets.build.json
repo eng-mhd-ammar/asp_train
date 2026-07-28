@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "Hash": "SaU6QNJ1SwM4BFI8DIT9461QD9SiUPVC7jrIj3T5mqY=",
+  "Source": "asp",
+  "BasePath": "_content/asp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "asp/wwwroot",
+      "Source": "asp",
+      "ContentRoot": "/home/mhd-ammar/Desktop/asp/wwwroot/",
+      "BasePath": "_content/asp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products.cs",
+      "SourceId": "asp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/mhd-ammar/Desktop/asp/wwwroot/",
+      "BasePath": "_content/asp",
+      "RelativePath": "uploads/products#[.{fingerprint}]?.cs",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5ipweew5fc",
+      "Integrity": "47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/products.cs"
+    },
+    {
+      "Identity": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
+      "SourceId": "asp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/mhd-ammar/Desktop/asp/wwwroot/",
+      "BasePath": "_content/asp",
+      "RelativePath": "uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "r3i6dtimhb",
+      "Integrity": "JwKMNZQS7B5FO3K479O/k62xyrz/dHngiYR+PCyPG7M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/products.5ipweew5fc.cs",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products.cs",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Jul 2026 08:13:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5ipweew5fc"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/products.cs"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/products.cs",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products.cs",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "0"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Jul 2026 08:13:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133700"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JwKMNZQS7B5FO3K479O/k62xyrz/dHngiYR+PCyPG7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Jul 2026 08:27:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JwKMNZQS7B5FO3K479O/k62xyrz/dHngiYR+PCyPG7M="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.r3i6dtimhb.jpg",
+      "AssetFile": "/home/mhd-ammar/Desktop/asp/wwwroot/uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "133700"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JwKMNZQS7B5FO3K479O/k62xyrz/dHngiYR+PCyPG7M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 28 Jul 2026 08:27:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r3i6dtimhb"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/products/80014eb5-54c7-4d1c-90e9-4b11da846dfb.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JwKMNZQS7B5FO3K479O/k62xyrz/dHngiYR+PCyPG7M="
+        }
+      ]
+    }
+  ]
+}
