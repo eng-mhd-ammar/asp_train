@@ -2,7 +2,7 @@ using Common.Responses;
 
 public interface IProductService
 {
-    Task<ApiResponse<List<ProductResponseDto>>> GetProducts(PaginationParams pagination);
+    Task<ApiResponse<List<ProductResponseDto>>> GetProducts(PaginationParams pagination,  ProductFilterParams filters);
 
     Task<ApiResponse<ProductResponseDto>?> GetById(int id);
 

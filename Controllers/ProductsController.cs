@@ -1,6 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
 
-
 [ApiController]
 [Route("api/[controller]")]
 public class ProductsController : ControllerBase
@@ -14,9 +13,9 @@ public class ProductsController : ControllerBase
 
     [HttpGet]
     public async Task<IActionResult> GetProducts(
-        [FromQuery] PaginationParams pagination)
+        [FromQuery] PaginationParams pagination, [FromQuery] ProductFilterParams filters)
     {
-        var response = await _service.GetProducts(pagination);
+        var response = await _service.GetProducts(pagination, filters);
         return Ok(response);
     }
 

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/mhd-ammar/Desktop/asp_train/asp.csproj": {}
+    "/home/mhd-ammar/Desktop/training-coding-projects/asp_train/asp.csproj": {}
   },
   "projects": {
-    "/home/mhd-ammar/Desktop/asp_train/asp.csproj": {
+    "/home/mhd-ammar/Desktop/training-coding-projects/asp_train/asp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mhd-ammar/Desktop/asp_train/asp.csproj",
+        "projectUniqueName": "/home/mhd-ammar/Desktop/training-coding-projects/asp_train/asp.csproj",
         "projectName": "asp",
-        "projectPath": "/home/mhd-ammar/Desktop/asp_train/asp.csproj",
+        "projectPath": "/home/mhd-ammar/Desktop/training-coding-projects/asp_train/asp.csproj",
         "packagesPath": "/home/mhd-ammar/.nuget/packages/",
-        "outputPath": "/home/mhd-ammar/Desktop/asp_train/obj/",
+        "outputPath": "/home/mhd-ammar/Desktop/training-coding-projects/asp_train/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/mhd-ammar/.nuget/NuGet/NuGet.Config"
@@ -91,7 +91,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.118/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.119/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

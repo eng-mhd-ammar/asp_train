@@ -38,23 +38,24 @@ public class ExceptionMiddleware
         context.Response.ContentType =
             "application/json";
 
-        var response = exception switch
+        object response = exception switch
         {
-
             NotFoundException ex =>
             new
             {
                 status = false,
-                message = ex.Message
+                message = ex.Message,
+                errors = (object?)null
             },
-
+        
             BadRequestException ex =>
             new
             {
                 status = false,
-                message = ex.Message
+                message = ex.Message,
+                errors = (object?)null
             },
-
+        
             ValidationException ex =>
             new
             {
@@ -62,14 +63,14 @@ public class ExceptionMiddleware
                 message = ex.Message,
                 errors = ex.Errors
             },
-
+        
             _ =>
             new
             {
                 status = false,
-                message = "Internal server error"
+                message = "Internal server error",
+                errors = (object?)null
             }
-
         };
 
         context.Response.StatusCode =

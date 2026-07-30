@@ -1,6 +1,6 @@
 public interface IProductRepository
 {
-    Task<(List<Product>, int)> GetAll(PaginationParams pagination);
+    Task<(List<Product>, int)> GetAll(PaginationParams pagination, ProductFilterParams filters);
 
     Task<Product?> GetById(int id);
 

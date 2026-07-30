@@ -3,35 +3,57 @@ using Microsoft.EntityFrameworkCore;
 public class ProductRepository : IProductRepository
 {
     private readonly AppDbContext _context;
+    private readonly ProductSpecification _specification;
 
     public ProductRepository(AppDbContext context)
     {
         _context = context;
+        _specification = new ProductSpecification();
     }
 
     public async Task<(List<Product>, int)> GetAll(
-        PaginationParams pagination)
+    PaginationParams pagination,
+    ProductFilterParams filters)
+{
+
+    IQueryable<Product> query =
+        _context.Products
+        .IgnoreQueryFilters()
+        .AsQueryable();
+
+
+    query = _specification.Apply(
+        query,
+        filters
+    );
+
+
+    var totalItems =
+        await query.CountAsync();
+
+
+    if(pagination.Paginate)
     {
-        var query = _context.Products.AsQueryable();
-
-        var totalItems = await query.CountAsync();
-
-        if (pagination.Paginate)
-        {
-            query = query
-                .Skip(
-                    (pagination.Page - 1)
-                    * pagination.PageSize
-                )
-                .Take(
-                    pagination.PageSize
-                );
-        }
-        
-        var products = await query.ToListAsync();
-
-        return (products, totalItems);
+        query = query
+            .Skip(
+                (pagination.Page - 1)
+                * pagination.PageSize
+            )
+            .Take(
+                pagination.PageSize
+            );
     }
+
+
+    var products =
+        await query.ToListAsync();
+
+
+    return (
+        products,
+        totalItems
+    );
+}
 
     public async Task<Product?> GetById(int id)
     {

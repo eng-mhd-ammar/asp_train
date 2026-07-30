@@ -9,7 +9,6 @@ public class ProductService : IProductService
     private readonly IProductRepository _repository;
     private readonly IMapper _mapper;
     private readonly IFileService _fileService;
-
     private readonly IValidator<ProductCreateDto> _createValidator;
     private readonly IValidator<UpdateProductDto> _updateValidator;
 
@@ -29,10 +28,10 @@ public class ProductService : IProductService
     }
 
     public async Task<ApiResponse<List<ProductResponseDto>>> GetProducts(
-        PaginationParams pagination)
+        PaginationParams pagination, ProductFilterParams filters)
     {
         var (products, totalItems) =
-            await _repository.GetAll(pagination);
+            await _repository.GetAll(pagination, filters);
 
         var data =
             _mapper.Map<List<ProductResponseDto>>(products);

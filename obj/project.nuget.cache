@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WsDxyj6YRkA=",
+  "dgSpecHash": "OmEq2TGI9Ag=",
   "success": true,
-  "projectFilePath": "/home/mhd-ammar/Desktop/asp_train/asp.csproj",
+  "projectFilePath": "/home/mhd-ammar/Desktop/training-coding-projects/asp_train/asp.csproj",
   "expectedPackageFiles": [
     "/home/mhd-ammar/.nuget/packages/automapper/12.0.1/automapper.12.0.1.nupkg.sha512",
     "/home/mhd-ammar/.nuget/packages/automapper.extensions.microsoft.dependencyinjection/12.0.1/automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
@@ -51,5 +51,12 @@
     "/home/mhd-ammar/.nuget/packages/system.text.json/9.0.0/system.text.json.9.0.0.nupkg.sha512",
     "/home/mhd-ammar/.nuget/packages/system.threading.channels/7.0.0/system.threading.channels.7.0.0.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json."
+    }
+  ]
 }
